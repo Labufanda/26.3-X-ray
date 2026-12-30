@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1, "id": "clientxray", "version": "1.0.0", "name": "Client X-Ray",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.xray.ClientXray"] },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
