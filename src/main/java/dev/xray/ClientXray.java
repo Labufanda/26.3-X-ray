@@ -17,7 +17,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.BlockHitResult;
 
 public class ClientXray implements ClientModInitializer {
-    private static final int RADIUS = 125;
+    private static final int RADIUS = 60;
     private static final int FLAGS = Block.UPDATE_CLIENTS | Block.UPDATE_KNOWN_SHAPE;
 
     private final Map<BlockPos, BlockState> originals = new HashMap<>();
